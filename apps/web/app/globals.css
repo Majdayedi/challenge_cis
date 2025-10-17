@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  /* Button Variants - Kid-friendly, bright, and accessible */
+  .btn-primary {
+    @apply px-8 py-4 rounded-full font-bold text-lg text-white
+           bg-gradient-to-r from-blue-500 to-blue-600
+           hover:from-blue-600 hover:to-blue-700
+           shadow-lg hover:shadow-xl
+           transform hover:scale-105 active:scale-95
+           transition-all duration-200 ease-out
+           min-h-[48px] min-w-[120px]
+           focus:outline-none focus:ring-4 focus:ring-blue-300;
+  }
+
+  .btn-secondary {
+    @apply px-8 py-4 rounded-full font-bold text-lg text-white
+           bg-gradient-to-r from-purple-500 to-purple-600
+           hover:from-purple-600 hover:to-purple-700
+           shadow-lg hover:shadow-xl
+           transform hover:scale-105 active:scale-95
+           transition-all duration-200 ease-out
+           min-h-[48px] min-w-[120px]
+           focus:outline-none focus:ring-4 focus:ring-purple-300;
+  }
+
+  .btn-tertiary {
+    @apply px-8 py-4 rounded-full font-bold text-lg text-white
+           bg-gradient-to-r from-green-500 to-teal-500
+           hover:from-green-600 hover:to-teal-600
+           shadow-lg hover:shadow-xl
+           transform hover:scale-105 active:scale-95
+           transition-all duration-200 ease-out
+           min-h-[48px] min-w-[120px]
+           focus:outline-none focus:ring-4 focus:ring-green-300;
+  }
+
+  /* Card styles */
+  .card {
+    @apply bg-white/90 backdrop-blur-md rounded-2xl p-6 shadow-xl;
+  }
+
+  /* Glass morphism effect */
+  .glass {
+    @apply bg-white/20 backdrop-blur-lg rounded-xl border border-white/30;
+  }
+}
+
+@layer utilities {
+  /* Respect reduced motion preference */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  /* Custom utilities for kid-friendly design */
+  .text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  .text-shadow-lg {
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.2);
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "epic-quest",
+  "title": "The Crystal of Truth",
+  "synopsis": "A mysterious crystal has appeared in your village. It shows people their true intentions—but some fear the truth. Will you use it wisely?",
+  "startNodeId": "start",
+  "stats": {
+    "courage": { "label": "Courage", "initial": 1 },
+    "logic": { "label": "Logic", "initial": 1 },
+    "kindness": { "label": "Kindness", "initial": 1 }
+  },
+  "version": "1.0.0",
+  "nodes": [
+    {
+      "id": "start",
+      "title": "The Glowing Discovery",
+      "text": "You find a shimmering crystal in the forest. When you touch it, you see a vision of your village—some people are hiding secrets. The crystal whispers: 'I reveal truth, but truth can hurt. Use me wisely.'",
+      "choices": [
+        {
+          "id": "c1",
+          "label": "Take the crystal to the village elder immediately",
+          "leadsTo": "elder",
+          "effects": { "logic": 2 }
+        },
+        {
+          "id": "c2",
+          "label": "Test the crystal on yourself first to understand it",
+          "leadsTo": "test",
+          "effects": { "courage": 2 }
+        },
+        {
+          "id": "c3",
+          "label": "Hide the crystal to protect people from harsh truths",
+          "leadsTo": "hide",
+          "effects": { "kindness": 2 }
+        }
+      ]
+    },
+    {
+      "id": "elder",
+      "title": "The Elder's Wisdom",
+      "text": "The village elder examines the crystal. 'This is powerful,' she says. 'It can solve the recent thefts, but it might reveal painful secrets too. What should we do?'",
+      "choices": [
+        {
+          "id": "c4",
+          "label": "Use it to find the thief and restore justice",
+          "leadsTo": "justice",
+          "effects": { "logic": 1, "courage": 1 }
+        },
+        {
+          "id": "c5",
+          "label": "Suggest using it only with people's permission",
+          "leadsTo": "consent",
+          "effects": { "kindness": 2 }
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "title": "The Mirror of Self",
+      "text": "You gaze into the crystal. It shows you a vision: you once kept a secret that hurt your best friend. You realize the crystal doesn't judge—it only shows truth. Now you understand its power.",
+      "choices": [
+        {
+          "id": "c6",
+          "label": "Apologize to your friend and make amends",
+          "leadsTo": "amends",
+          "effects": { "kindness": 2, "courage": 1 }
+        },
+        {
+          "id": "c7",
+          "label": "Keep the crystal secret to avoid hurting others",
+          "leadsTo": "secret",
+          "effects": { "logic": 1 }
+        }
+      ]
+    },
+    {
+      "id": "hide",
+      "title": "The Weight of Secrets",
+      "text": "You hide the crystal, but strange things happen. People's lies grow bigger, and the village becomes more divided. Maybe some truths need to be revealed...",
+      "choices": [
+        {
+          "id": "c8",
+          "label": "Reveal the crystal and explain your intentions",
+          "leadsTo": "reveal",
+          "effects": { "courage": 2, "kindness": 1 }
+        },
+        {
+          "id": "c9",
+          "label": "Destroy the crystal to end its influence",
+          "leadsTo": "destroy",
+          "effects": { "courage": 1 }
+        }
+      ]
+    },
+    {
+      "id": "justice",
+      "title": "Truth Brings Light",
+      "text": "The crystal reveals the thief—but also shows why they stole: to feed their sick family. The village learns that justice must include compassion. Everyone works together to help.",
+      "ending": true,
+      "choices": []
+    },
+    {
+      "id": "consent",
+      "title": "Respect and Harmony",
+      "text": "The village agrees: the crystal will only be used when people choose to face their truths. Some use it, some don't. The village becomes stronger through respect and choice.",
+      "ending": true,
+      "choices": []
+    },
+    {
+      "id": "amends",
+      "title": "Courage to Change",
+      "text": "Your apology heals your friendship. Inspired, others in the village start being more honest. The crystal's true power was showing that honesty, paired with kindness, can heal.",
+      "ending": true,
+      "choices": []
+    },
+    {
+      "id": "secret",
+      "title": "The Burden of Knowledge",
+      "text": "You keep the secret, but it weighs on you. You realize that running from truth doesn't make it disappear—it only makes it heavier. Sometimes facing truth is the kindest choice.",
+      "ending": true,
+      "choices": []
+    },
+    {
+      "id": "reveal",
+      "title": "Honesty's Reward",
+      "text": "You explain why you hid the crystal. The village understands your compassion. Together, you decide how to use it fairly. Your honesty inspires others to be truthful too.",
+      "ending": true,
+      "choices": []
+    },
+    {
+      "id": "destroy",
+      "title": "A Different Path",
+      "text": "You shatter the crystal. Its magic fades, but you've learned: you don't need a magical object to seek truth. You can choose honesty and kindness every day.",
+      "ending": true,
+      "choices": []
+    }
+  ]
+}

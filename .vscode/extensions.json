@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "bradlc.vscode-tailwindcss",
+    "PMChristensen.three-snippets",
+    "ms-vscode.vscode-typescript-next"
+  ]
+}

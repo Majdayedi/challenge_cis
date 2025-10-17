@@ -1,0 +1,98 @@
+{
+  "id": "mystery-notebook",
+  "title": "The Mysterious Notebook",
+  "synopsis": "A shimmering notebook appears in the library—it seems to nudge memories and feelings. Will you use it for good or mischief?",
+  "startNodeId": "start",
+  "stats": {
+    "courage": { "label": "Courage", "initial": 1 },
+    "logic": { "label": "Logic", "initial": 1 },
+    "kindness": { "label": "Kindness", "initial": 1 }
+  },
+  "version": "1.0.0",
+  "nodes": [
+    {
+      "id": "start",
+      "title": "A Curious Find",
+      "text": "You discover a shimmering notebook tucked between dusty books in the school library. It seems to glow faintly when you touch it. What do you do?",
+      "choices": [
+        {
+          "id": "c1",
+          "label": "Open it carefully and read the first page",
+          "leadsTo": "careful",
+          "effects": { "logic": 1 }
+        },
+        {
+          "id": "c2",
+          "label": "Show it to your best friend first",
+          "leadsTo": "friend",
+          "effects": { "kindness": 1 }
+        },
+        {
+          "id": "c3",
+          "label": "Take it home immediately to study it",
+          "leadsTo": "home",
+          "effects": { "courage": 1 }
+        }
+      ]
+    },
+    {
+      "id": "careful",
+      "title": "Careful Notes",
+      "text": "As you open it, golden rules appear in glowing ink: 'Use with care. Every word shapes someone's day.' You realize this notebook can influence people's feelings—but only for good if used wisely.",
+      "choices": [
+        {
+          "id": "c4",
+          "label": "Write your name to claim it properly",
+          "leadsTo": "ending_brave",
+          "effects": { "courage": 1 }
+        },
+        {
+          "id": "c5",
+          "label": "Write a kind message for someone who seems sad",
+          "leadsTo": "ending_kind",
+          "effects": { "kindness": 2 }
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "title": "Shared Discovery",
+      "text": "Your friend's eyes widen as they see the shimmering pages. Together, you read the rules: 'Share joy, not secrets. Lift others up.' You both decide to use it to spread kindness around school.",
+      "choices": [
+        {
+          "id": "c6",
+          "label": "Plan kind surprises for classmates",
+          "leadsTo": "ending_kind",
+          "effects": { "kindness": 2 }
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": "Solo Investigation",
+      "text": "At home, you carefully test the notebook. You write 'I feel brave today' and suddenly feel a surge of confidence. This could help so many people! But you need to be responsible.",
+      "choices": [
+        {
+          "id": "c7",
+          "label": "Make a plan to help classmates facing challenges",
+          "leadsTo": "ending_brave",
+          "effects": { "courage": 1, "logic": 1 }
+        }
+      ]
+    },
+    {
+      "id": "ending_brave",
+      "title": "Brave New Start",
+      "text": "You choose to use the notebook responsibly, helping friends find courage when they need it most. The notebook glows warmly, happy with your choice. You've become a quiet hero!",
+      "ending": true,
+      "choices": []
+    },
+    {
+      "id": "ending_kind",
+      "title": "Spreading Kindness",
+      "text": "Day by day, you use the notebook to lift spirits and share joy. Your school becomes a brighter, happier place. The notebook shimmers with satisfaction—you've chosen the path of kindness!",
+      "ending": true,
+      "choices": []
+    }
+  ]
+}
